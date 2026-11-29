@@ -2,7 +2,7 @@
 
 > 学习笔记库 · 长期积累的项目 / 工具 / 运维 / 安全 / 3D / AI 调研
 > 按主题分类,每个目录有自己的 README.md 索引
-> **共 110 个文档,4 个顶层分类 + 2 个 misc 专题目录**
+> **共 111 个文档,4 个顶层分类 + 2 个 misc 专题目录**
 > 🌐 在线阅读(mdBook): https://ishadowland.github.io/iswiki/
 
 ---
@@ -15,7 +15,7 @@ iswiki/
 ├── ai-vibecoding-agents/         🤖 AI coding agent / 编排 / skill(41)
 ├── developer-productivity/       ⚡ 开发者生产力 / 个人项目(8)
 ├── ops-cybersec-dba/             🛠️ Ops / Cybersec / DBA / 监控(38)
-├── web-frontend-ui/              🌐 Web 前端 / UI 库 / 3D / WebGPU(19)
+├── web-frontend-ui/              🌐 Web 前端 / UI 库 / 3D / WebGPU(20)
 └── misc/
     ├── OS-gaming-console/        🎮 掌机 / 自定义 firmware(2)
     └── open-source-games/        📚 开源游戏清单 / 生态索引(1)
@@ -117,11 +117,12 @@ iswiki/
 
 ---
 
-## 🌐 [web-frontend-ui/](web-frontend-ui/) — Web 前端 / UI 库 / 3D / WebGPU(19)
+## 🌐 [web-frontend-ui/](web-frontend-ui/) — Web 前端 / UI 库 / 3D / WebGPU(20)
 
 | 文档 | 一句话 |
 |---|---|
 | [agoraFlat](web-frontend-ui/agoraFlat.md) | 声网开源的 Web/Desktop/Android 全端在线互动教室。 |
+| [fileViewer](web-frontend-ui/fileViewer.md) | ⭐3,117 的纯前端文件预览组件库:浏览器内预览 **275 个扩展名 / 47 条管线**,Worker + WASM + 随包字体,资产全可自托管(政企内网离线)。⚠️ 文章实核:275/225/50/47 与 **7207 个文件**四个数字**精确命中**,但漏了三件更硬的——**① high-fidelity 只占 51 个扩展名**(另 216 个是"结构可读"不保证还原,选型必须按 `supportLevel` 过滤);**② `@file-viewer/ppt` 内置水印,去水印需商业授权**(比 CAD 的 AGPL 更易卡交付);**③ bus factor ≈ 1**(一人占 87.4% 提交)。实测 core 2.5 MB / web-full **107.5 MB**,npm 周下载 core 42,806 vs full **1,203** —— 生产的正确姿势是 core + 按需 preset,不是 full。 |
 | [animeJs](web-frontend-ui/animeJs.md) | juliangarnier/anime 的 v4 动画引擎(73.4k★ MIT),一套 `animate()` API 同时驱动 CSS / SVG / DOM / JS 对象 / Three.js 物体;零运行时依赖,ESM tree-shake 子路径(animation / timeline / stagger / svg / waapi / adapters/three);和 GSAP 对照下适合 sanfine.art 首页 hero / 卡片 stagger / SVG 描边动效。 |
 | [artemis-art-direction](web-frontend-ui/artemis-art-direction.md) | Artemis 的视觉风格 = Blueprint × 太空电影 × 琥珀橙焦点色的工程解读。 |
 | [artemis-redradman](web-frontend-ui/artemis-redradman.md) | Three.js 在浏览器里复刻 NASA Artemis II 载人登月任务(14 阶段 / 16 飞行器组件)。 |
@@ -181,15 +182,15 @@ iswiki/
 |---|---|
 | 🤖 ai-vibecoding-agents | 41 |
 | 🛠️ ops-cybersec-dba | 38 |
-| 🌐 web-frontend-ui | 19 |
+| 🌐 web-frontend-ui | 20 |
 | ⚡ developer-productivity | 8 |
 | 📌 misc/OS-gaming-console | 2 |
 | 📚 misc/open-source-games | 1 |
-| **分类小计** | **109** |
+| **分类小计** | **110** |
 | 根级（未分类） | 1 |
-| **总计** | **110** |
+| **总计** | **111** |
 
-(109 个被分类的 doc + 1 个根级 doc + 1 个根 README.md + 1 个 CONTRIBUTING.md)
+(110 个被分类的 doc + 1 个根级 doc + 1 个根 README.md + 1 个 CONTRIBUTING.md)
 
 ---
 

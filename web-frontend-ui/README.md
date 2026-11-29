@@ -9,6 +9,7 @@
 | 文档 | 描述 |
 |------|------|
 | [agoraFlat](agoraFlat.md)
+| [fileViewer](fileViewer.md) | 纯前端浏览器内文件预览组件库:275 个扩展名 / 47 条管线,Worker + WASM + 随包字体,资产全可自托管(政企内网离线可用)。⚠️ 实核:文章四个核心数字精确命中,但漏了 **high-fidelity 只占 51 个扩展名**(216 个仅"结构可读")、**`@file-viewer/ppt` 内置水印需商业授权**、**bus factor ≈ 1**;实测 core 2.5 MB vs web-full 107.5 MB,生产应走 core + 按需 preset。 |
 | [animeJs](animeJs.md)
 | [artemis-art-direction](artemis-art-direction.md)
 | [artemis-redradman](artemis-redradman.md)
@@ -28,4 +29,4 @@
 | [vgpu](vgpu.md)
 | [weatherNext](weatherNext.md)
 
-**共 19 个文档**。
+**共 20 个文档**。

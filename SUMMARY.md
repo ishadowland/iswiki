@@ -168,6 +168,8 @@ iswiki — 技术调研笔记索引
 
 - [agoraFlat](web-frontend-ui/agoraFlat.md)
 
+- [fileViewer](web-frontend-ui/fileViewer.md)
+
 - [animeJs](web-frontend-ui/animeJs.md)
 
 - [artemis-art-direction](web-frontend-ui/artemis-art-direction.md)
