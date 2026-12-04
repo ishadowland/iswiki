@@ -188,6 +188,8 @@ iswiki — 技术调研笔记索引
 
 - [pascalEditor](web-frontend-ui/pascalEditor.md)
 
+- [portPilot](web-frontend-ui/portPilot.md)
+
 - [scDatav](web-frontend-ui/scDatav.md)
 
 - [humanAtlas](web-frontend-ui/humanAtlas.md)

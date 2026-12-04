@@ -2,7 +2,7 @@
 
 > 学习笔记库 · 长期积累的项目 / 工具 / 运维 / 安全 / 3D / AI 调研
 > 按主题分类,每个目录有自己的 README.md 索引
-> **共 111 个文档,4 个顶层分类 + 2 个 misc 专题目录**
+> **共 112 个文档,4 个顶层分类 + 2 个 misc 专题目录**
 > 🌐 在线阅读(mdBook): https://ishadowland.github.io/iswiki/
 
 ---
@@ -15,7 +15,7 @@ iswiki/
 ├── ai-vibecoding-agents/         🤖 AI coding agent / 编排 / skill(41)
 ├── developer-productivity/       ⚡ 开发者生产力 / 个人项目(8)
 ├── ops-cybersec-dba/             🛠️ Ops / Cybersec / DBA / 监控(38)
-├── web-frontend-ui/              🌐 Web 前端 / UI 库 / 3D / WebGPU(20)
+├── web-frontend-ui/              🌐 Web 前端 / UI 库 / 3D / WebGPU(21)
 └── misc/
     ├── OS-gaming-console/        🎮 掌机 / 自定义 firmware(2)
     └── open-source-games/        📚 开源游戏清单 / 生态索引(1)
@@ -117,7 +117,7 @@ iswiki/
 
 ---
 
-## 🌐 [web-frontend-ui/](web-frontend-ui/) — Web 前端 / UI 库 / 3D / WebGPU(20)
+## 🌐 [web-frontend-ui/](web-frontend-ui/) — Web 前端 / UI 库 / 3D / WebGPU(21)
 
 | 文档 | 一句话 |
 |---|---|
@@ -132,6 +132,7 @@ iswiki/
 | [nova3d](web-frontend-ui/nova3d.md) | AI 不直接生成网格而写 Blender Python 构造程序,输出结构化 GLB。 |
 | [odometer](web-frontend-ui/odometer.md) | HubSpot 的 JS/CSS 数字动画库,< 3kb,翻牌式数字滚动过渡。 |
 | [pascalEditor](web-frontend-ui/pascalEditor.md) | R3F + WebGPU 的开源 3D 建筑/BIM/数字孪生编辑器,自带 MCP server。 |
+| [portPilot](web-frontend-ui/portPilot.md) | ⚠️ **用户给的 `agentthink/port-pilot` 不是项目本体,而是 2026-11-22 建的再发布快照** —— 与上游 `jerry-token/serialbot` 的 `222d543` **tree hash 完全一致、`diff -rq` 零差异**,但**不是 GitHub fork**(`fork:false`)、单 commit `init`、作者留名 "Your Name"。上游作者本人来开了 issue 声明此事。⭐ **快照冻结了 2 个已修漏洞**(`url 2.5.8` → RUSTSEC-2026-0592、`cookie 0.18.2` → RUSTSEC-2026-0594,cargo-deny 直接红),且落后上游 **85 个 commit**。⭐ 该账号是**镜像农场**(136 个公开仓 / 99 个 `fork:false`,抽查 3 个上游 tree 全对上)。附 4 步判定脚本 + tree 对拍法。上游本体则是**给 AI 用的硬件验证闭环**:MCP 17 工具 + `Guard` 逐次人工审批 + **token/loopback/Host 白名单/Origin 全拒四道锁**,`io.wait_for` 把 28 KB 日志压成 52 字节。 |
 | [scDatav](web-frontend-ui/scDatav.md) | Three.js + React 19 数据大屏:一张四川地图做出地形纹理/热力起伏/蓝色电力风/GLB 拆解 4 种风格,Apache-2.0 可商用。 |
 | [humanAtlas](web-frontend-ui/humanAtlas.md) | React + Three.js + BodyParts3D 4.0 的 3D 人体解剖浏览器,2234 mesh + 3432 概念 + 爆炸图。 |
 | [shinjukuIndoorThreejsDemo](web-frontend-ui/shinjukuIndoorThreejsDemo.md) | 日本国土交通省新宿站室内 GIS 数据丢进 Three.js 做 3D 分层楼栋 + 流光行人。 |
@@ -182,15 +183,15 @@ iswiki/
 |---|---|
 | 🤖 ai-vibecoding-agents | 41 |
 | 🛠️ ops-cybersec-dba | 38 |
-| 🌐 web-frontend-ui | 20 |
+| 🌐 web-frontend-ui | 21 |
 | ⚡ developer-productivity | 8 |
 | 📌 misc/OS-gaming-console | 2 |
 | 📚 misc/open-source-games | 1 |
-| **分类小计** | **110** |
+| **分类小计** | **111** |
 | 根级（未分类） | 1 |
-| **总计** | **111** |
+| **总计** | **112** |
 
-(110 个被分类的 doc + 1 个根级 doc + 1 个根 README.md + 1 个 CONTRIBUTING.md)
+(111 个被分类的 doc + 1 个根级 doc + 1 个根 README.md + 1 个 CONTRIBUTING.md)
 
 ---
 

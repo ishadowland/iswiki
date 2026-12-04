@@ -20,6 +20,7 @@
 | [nova3d](nova3d.md)
 | [odometer](odometer.md)
 | [pascalEditor](pascalEditor.md)
+| [portPilot](portPilot.md) | ⚠️ 用户给的 `agentthink/port-pilot` 实为上游 `jerry-token/serialbot`(SerialBot)的**再发布快照**:tree hash 完全一致、`diff -rq` 零差异,但**非 GitHub fork**、单 commit、落后上游 **85 个 commit**。⭐ 快照**冻结了 2 个已修漏洞**(`url 2.5.8` / `cookie 0.18.2`,cargo-deny 直接红)。附 4 步镜像判定 + tree 对拍脚本。上游本体 = 给 AI 用的硬件验证闭环:MCP 17 工具 + `Guard` 逐次人工审批 + token/loopback/Host/Origin 四道锁。 |
 | [scDatav](scDatav.md)
 | [shinjukuIndoorThreejsDemo](shinjukuIndoorThreejsDemo.md)
 | [stadiView](stadiView.md)
@@ -29,4 +30,4 @@
 | [vgpu](vgpu.md)
 | [weatherNext](weatherNext.md)
 
-**共 20 个文档**。
+**共 21 个文档**。
