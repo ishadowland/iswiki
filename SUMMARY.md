@@ -12,6 +12,8 @@ iswiki — 技术调研笔记索引
 
 - [fireside-sprint1](ai-vibecoding-agents/fireside-sprint1.md)
 
+- [GregIsenbergAiAgent](ai-vibecoding-agents/GregIsenbergAiAgent.md)
+
 - [i-have-adhd](ai-vibecoding-agents/i-have-adhd.md)
 
 - [img2threejs](ai-vibecoding-agents/img2threejs.md)
