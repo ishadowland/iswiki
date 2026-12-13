@@ -33,6 +33,7 @@ iswiki — 技术调研笔记索引
 - [3dgs-substation-digital-twin](ai-vibecoding-agents/3dgs-substation-digital-twin.md)
 
 - [anthropicAiCodeReview](ai-vibecoding-agents/anthropicAiCodeReview.md)
+- [aiSoftwareFactory](ai-vibecoding-agents/aiSoftwareFactory.md)
 
 - [lobeHub](ai-vibecoding-agents/lobeHub.md)
 

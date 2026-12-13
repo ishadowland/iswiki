@@ -2,7 +2,7 @@
 
 > 学习笔记库 · 长期积累的项目 / 工具 / 运维 / 安全 / 3D / AI 调研
 > 按主题分类,每个目录有自己的 README.md 索引
-> **共 113 个文档,4 个顶层分类 + 2 个 misc 专题目录**
+> **共 114 个文档,4 个顶层分类 + 2 个 misc 专题目录**
 > 🌐 在线阅读(mdBook): https://ishadowland.github.io/iswiki/
 
 ---
@@ -12,7 +12,7 @@
 ```
 iswiki/
 ├── README.md
-├── ai-vibecoding-agents/         🤖 AI coding agent / 编排 / skill(42)
+├── ai-vibecoding-agents/         🤖 AI coding agent / 编排 / skill(43)
 ├── developer-productivity/       ⚡ 开发者生产力 / 个人项目(8)
 ├── ops-cybersec-dba/             🛠️ Ops / Cybersec / DBA / 监控(38)
 ├── web-frontend-ui/              🌐 Web 前端 / UI 库 / 3D / WebGPU(21)
@@ -23,7 +23,7 @@ iswiki/
 
 ---
 
-## 🤖 [ai-vibecoding-agents/](ai-vibecoding-agents/) — AI coding agent / 编排 / skill(42)
+## 🤖 [ai-vibecoding-agents/](ai-vibecoding-agents/) — AI coding agent / 编排 / skill(43)
 
 | 文档 | 一句话 |
 |---|---|
@@ -38,6 +38,7 @@ iswiki/
 | [bagidea-office](ai-vibecoding-agents/bagidea-office.md) | Claude Code 当引擎、脑子可换的桌面像素小人办公室:20 模型混搭 / agent 自发开会 / 自提案 plugin / 真·桌面壁纸模式 / WorkerW 监督 / 三层预算 / 5 套团队模板。228⭐,3 个月增长。 |
 | [3dgs-substation-digital-twin](ai-vibecoding-agents/3dgs-substation-digital-twin.md) | 3DGS 在变电站数字孪生的深度分析(去除营销,技术原理 + 5 大真实优势 + 7 大不足 + 6 大工程挑战 + 成本估算)。 |
 | [anthropicAiCodeReview](ai-vibecoding-agents/anthropicAiCodeReview.md) | 马克的工作坊解读 Anthropic《How the Claude Code team does code review》:**90% 代码由 AI 写**时如何审核 —— 重构为**七层自动防线** + 三个优化目标(评测集/降噪/收敛)。**用全新 context 的 agent 审 diff**、**后几轮只审新 diff**(git blame 实测 59% 是老代码)、**一轮过审 65%→78% / PR 翻倍而回滚降 40%+**。⚠️ 原文 6 项视频未讲 + 数据为单点无对照。**+ §十 评论区精选**(17 条全量 / 4 条建设性讨论:质疑指标本身 · AI reviewer 永不收手 · 调参类比)。 |
+| [aiSoftwareFactory](ai-vibecoding-agents/aiSoftwareFactory.md) | ⭐ 软件工厂方法论的一手拆解(18 分钟中文综述 → **回到 3 场英文演讲 + 2 份官方逐字稿 + 4 篇一手材料**逐条核验)。**核心命题**:瓶颈从来不是生成而是**验证**;人在工厂里的位置不是"出货门盖章"而是**设计生产线、决定闸门位置**。⭐ Osmani 三层术语 **loop→harness→factory** + **back pressure 法则**("只能给 loop 你能便宜可靠验证的那么多自主权")+ **comprehension debt 理解债**;⭐ Horthy 的 **RL 奖励函数里没有"可维护性"这一项**(烂架构的代价以月/年计,reward signal 跨不过时间差)+ **四层前置决定**(产品/系统架构/**程序设计——最被忽略**/垂直切片,30 分钟规划省几小时审查)+ **"你没有太多 PR,你有太多坏 PR"**;⭐ 四座真实工厂逐个拆:**Uber Minion**(5,000 工程师/月 15% PR · green lane 约 100 项目 · floating/verified main 双分支 · 审查给置信度被骂→改给严重性 · 工厂给自己开问题单)/ **Factory Workstreams**(6 工作流 · **只开 2 个 PR** 的铁律来自"CI 团队叫我别再空转审查机器人" · **10 万行 Go→TS** · ⭐ **`useEffect` lint 禁令 = 人可以强势而不付速度代价** · PR 讨论自动生成 Oxlint 规则)/ **Warp Open Factory Spec**(MIT · 工厂即代码 · 22 座示例 · **"无关留言/标签/机器人都不算核准"**)/ **StrongDM 关灯工厂**(两条铁律 · **scenario 当 holdout set** · satisfaction 取代布尔通过 · **Digital Twin Universe** 分身 Okta/Jira/Slack · $1,000/天=**$20,000/月/人**)。⚠️ 一手核验 3 处:视频说 SWE-bench **实为 SWE-bench Multilingual** / **视频完全没提 Faros AI 报告**(31.3% PR 跳过审查)/ 视频没给 Osmani 的 back pressure 与 **agent 耐受步数 3–10 步、超 20 步丢主线**;⭐ ASR 把 "Dan Shapiro" 听成 "Dentsu Bureau",**视频反而是对的**。评论区仅 2 条,唯一实质评论(@AlexC_2026)击中全部演讲都没讲的层:**"所有工厂都要有明确的规格"——老板一言堂的公司,最强的模型也救不了**。 |
 - [armorpaint-tech-selection](armorpaint-tech-selection.md) — ArmorPaint 开源 PBR 纹理绘制工具(给初级前端 + PM 的技术选型参考,12 节,含 9 年时间线 / 5 大方案对比 / 6 大限制 / 借鉴到自己的项目)
 | [lobeHub](ai-vibecoding-agents/lobeHub.md) | 把零散 LLM Agent 统一纳管的"首席 Agent 运营官"产品(招聘/排班/IM 网关)。 |
 | [logue](ai-vibecoding-agents/logue.md) | macOS 端完全本地(Apple Silicon MLX)的 AI 会议笔记 + 写作助手。 |
@@ -182,17 +183,17 @@ iswiki/
 
 | 分类 | 文档数 |
 |---|---|
-| 🤖 ai-vibecoding-agents | 42 |
+| 🤖 ai-vibecoding-agents | 43 |
 | 🛠️ ops-cybersec-dba | 38 |
 | 🌐 web-frontend-ui | 21 |
 | ⚡ developer-productivity | 8 |
 | 📌 misc/OS-gaming-console | 2 |
 | 📚 misc/open-source-games | 1 |
-| **分类小计** | **111** |
+| **分类小计** | **113** |
 | 根级（未分类） | 1 |
-| **总计** | **112** |
+| **总计** | **114** |
 
-(111 个被分类的 doc + 1 个根级 doc + 1 个根 README.md + 1 个 CONTRIBUTING.md)
+(113 个被分类的 doc + 1 个根级 doc + 1 个根 README.md + 1 个 CONTRIBUTING.md)
 
 ---
 
