@@ -2,7 +2,7 @@
 
 > 学习笔记库 · 长期积累的项目 / 工具 / 运维 / 安全 / 3D / AI 调研
 > 按主题分类,每个目录有自己的 README.md 索引
-> **共 114 个文档,4 个顶层分类 + 2 个 misc 专题目录**
+> **共 115 个文档,4 个顶层分类 + 3 个 misc 专题目录**
 > 🌐 在线阅读(mdBook): https://ishadowland.github.io/iswiki/
 
 ---
@@ -177,6 +177,12 @@ iswiki/
 |---|---|
 | [open-source-games](misc/open-source-games/open-source-games.md) | 18.4k★ 策展型开源游戏清单(177 个游戏/项目,19 分类)。**实测复核其 issue #128 链接健康报告**:10 个 archived 仓库 **10/10 属实**;15 条"死链"是 Wikipedia 嵌套括号导致 URL 被截断的**误报**(README 原文链接其实完整)。附 21 个主流游戏的语言/⭐/最后 push/archived 实测表 + 列表解析脚本(含 `re.M` 陷阱)。 |
 
+#### 🌾 [misc/agricultural-cv-datasets/](misc/agricultural-cv-datasets/) — 农业作物检测数据集(1)
+
+| 文档 | 一句话 |
+|---|---|
+| [AgriculturalCropDetectionDatasets](misc/agricultural-cv-datasets/AgriculturalCropDetectionDatasets.md) | 14 个免费农业作物检测/分割数据集速览（玉米/大豆/烟草/土豆/甜菜/卷心菜/萝卜/水稻/棉花），含 GSD、环境差异、注释质量选型指南，Roboflow Universe 获取渠道，全部 CC BY 4.0。 |
+
 ---
 
 ## 📊 统计
@@ -189,11 +195,12 @@ iswiki/
 | ⚡ developer-productivity | 8 |
 | 📌 misc/OS-gaming-console | 2 |
 | 📚 misc/open-source-games | 1 |
-| **分类小计** | **113** |
+| 🌾 misc/agricultural-cv-datasets | 1 |
+| **分类小计** | **114** |
 | 根级（未分类） | 1 |
-| **总计** | **114** |
+| **总计** | **115** |
 
-(113 个被分类的 doc + 1 个根级 doc + 1 个根 README.md + 1 个 CONTRIBUTING.md)
+(114 个被分类的 doc + 1 个根级 doc + 1 个根 README.md + 1 个 CONTRIBUTING.md)
 
 ---
 

@@ -244,3 +244,9 @@ iswiki — 技术调研笔记索引
 - [📋 misc/open-source-games 域索引](misc/open-source-games/README.md)
 
 - [open-source-games](misc/open-source-games/open-source-games.md)
+
+## misc/agricultural-cv-datasets
+
+- [📋 misc/agricultural-cv-datasets 域索引](misc/agricultural-cv-datasets/README.md)
+
+- [AgriculturalCropDetectionDatasets](misc/agricultural-cv-datasets/AgriculturalCropDetectionDatasets.md)
