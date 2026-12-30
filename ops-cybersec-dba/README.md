@@ -17,6 +17,7 @@
 | [cve-2026-91403-emudhra-java-truststore](cve-2026-91403-emudhra-java-truststore.md) | eMudhra 中间 CA 私钥泄露(CVE-2026-91403):本机 Java 信任库体检 + 14 个官方测试端点实测矩阵 + 只封中间 CA 的手工兜底(附 16 张证书指纹清单)。 |
 | [disable-ipv6-multi-kernel](disable-ipv6-multi-kernel.md)
 | [dockerDiskSpaceSOP](dockerDiskSpaceSOP.md) | Docker 磁盘满的四阶段处置 SOP:Phase 1 只读定位(`context show` / `system df -v` / `buildx ls` / `buildx du`)→ Phase 2 由窄到宽分层清理 → Phase 3 阈值兜底 → Phase 4 复发预防。含 `buildx du` 的 `*` 号语义(共享存储导致"清完没释放")、`--filter` 全表 9 个 key、daemon.json 单 `=` vs buildkitd.toml 双 `==` 的坑、**本机实测 `Docker.raw` 实际 24.8G / 表观上限 1224G** 的稀疏文件陷阱。 |
+| [DockerRemoteApiUnauthorizedTakeover](DockerRemoteApiUnauthorizedTakeover.md) | Docker Remote API 2375 未授权接管排查：攻击链（端口暴露 → 特权容器挂载宿主根目录写 SSH 公钥 → 挖矿容器常驻）、三步排查（ss/ps/cat authorized_keys/docker ps）、处置（清理容器+公钥、关闭 2375、宿主复核）、加固建议（TLS/SSH隧道/端口监控/白名单/基线监控）。TeamTNT 家族头号入口。 |
 | [frpc-desktop](frpc-desktop.md) — FRP 内网穿透跨平台桌面客户端(Electron + Vue 3),可视化配 frpc 代理,6,875⭐ 头部项目
 | [kylinV10DisableIPv6](kylinV10DisableIPv6.md)
 | [K8sHostsEndpointsFailure](K8sHostsEndpointsFailure.md) | K8s「控制面全绿、业务全挂」事故复盘 + **K8s 小白概念补课**(架构图 / 名词表 / Service 转发链路 / 控制循环)。根因链:节点集体重启 → cloud-init `update_etc_hosts` 重写 `/etc/hosts` → endpoint slice controller 状态未恢复 → EndpointSlice 停在旧 Pod IP → kube-proxy 指向死 Pod。**⚠️ 一手核验纠正原文 7 处偏差**(最重要:`manage_etc_hosts` 官方默认是 `false` 不是"出厂预置 true";**Endpoints 自 v1.33 已弃用**,真实数据源是 EndpointSlice;§五的 metrics 日志是 metrics-server 而非 apiserver 在请求 kubelet)。含静态 Pod 目录禁放备份的官方警告 + 控制器工作计数量化「假活」的排查法。 |

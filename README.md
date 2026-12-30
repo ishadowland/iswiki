@@ -2,7 +2,7 @@
 
 > 学习笔记库 · 长期积累的项目 / 工具 / 运维 / 安全 / 3D / AI 调研
 > 按主题分类,每个目录有自己的 README.md 索引
-> **共 115 个文档,4 个顶层分类 + 3 个 misc 专题目录**
+> **共 116 个文档,4 个顶层分类 + 3 个 misc 专题目录**
 > 🌐 在线阅读(mdBook): https://ishadowland.github.io/iswiki/
 
 ---
@@ -14,7 +14,7 @@ iswiki/
 ├── README.md
 ├── ai-vibecoding-agents/         🤖 AI coding agent / 编排 / skill(43)
 ├── developer-productivity/       ⚡ 开发者生产力 / 个人项目(8)
-├── ops-cybersec-dba/             🛠️ Ops / Cybersec / DBA / 监控(38)
+├── ops-cybersec-dba/             🛠️ Ops / Cybersec / DBA / 监控(39)
 ├── web-frontend-ui/              🌐 Web 前端 / UI 库 / 3D / WebGPU(21)
 └── misc/
     ├── OS-gaming-console/        🎮 掌机 / 自定义 firmware(2)
@@ -74,7 +74,7 @@ iswiki/
 
 ---
 
-## 🛠️ [ops-cybersec-dba/](ops-cybersec-dba/) — Ops / Cybersec / DBA / 监控(38)
+## 🛠️ [ops-cybersec-dba/](ops-cybersec-dba/) — Ops / Cybersec / DBA / 监控(39)
 
 | 文档 | 一句话 |
 |---|---|
@@ -85,6 +85,7 @@ iswiki/
 | [cve-2026-91403-emudhra-java-truststore](ops-cybersec-dba/cve-2026-91403-emudhra-java-truststore.md) | eMudhra 8 个中间 CA 弱私钥(CVSS 9.1):本机 Java 8 / JDK 17 信任库体检 + 14 个官方测试端点实测矩阵 + 「只封中间 CA 不动根」的手工兜底。 |
 | [disable-ipv6-multi-kernel](ops-cybersec-dba/disable-ipv6-multi-kernel.md) | 多内核 Linux 引导菜单批量加 `ipv6.disable=1` 的完整 SOP。 |
 | [dockerDiskSpaceSOP](ops-cybersec-dba/dockerDiskSpaceSOP.md) | Docker 磁盘满四阶段 SOP:只读定位 → 分层清理 → 阈值兜底 → 复发预防。含 `buildx du` 共享存储语义、`--filter` 9 个 key、daemon.json `=` vs buildkitd.toml `==`、Mac 稀疏文件陷阱(实测实际 24.8G / 表观 1224G)。 |
+| [DockerRemoteApiUnauthorizedTakeover](ops-cybersec-dba/DockerRemoteApiUnauthorizedTakeover.md) | Docker Remote API 2375 未授权接管排查：攻击链（端口暴露 → 特权容器挂载宿主根目录写 SSH 公钥 → 挖矿容器常驻）、三步排查（ss/ps/cat authorized_keys/docker ps）、处置（清理容器+公钥、关闭 2375、宿主复核）、加固建议。TeamTNT 家族头号入口。 |
 | [kylinV10DisableIPv6](ops-cybersec-dba/kylinV10DisableIPv6.md) | 麒麟 V10 ARM 版通过 GRUB 内核参数彻底关闭 IPv6 的 5 步操作流程。 |
 | [K8sHostsEndpointsFailure](ops-cybersec-dba/K8sHostsEndpointsFailure.md) | K8s「控制面全绿、业务全挂」事故复盘 + **K8s 小白概念补课**(架构图 / 名词表 / Service 转发链路 / 控制循环)。根因链:节点集体重启 → cloud-init `update_etc_hosts` 重写 `/etc/hosts` → endpoint slice controller 状态未恢复 → EndpointSlice 停在旧 Pod IP → kube-proxy 指向死 Pod。**⚠️ 一手核验纠正原文 7 处偏差**(最重要两条:`manage_etc_hosts` 官方默认是 `false` 不是"出厂预置 true";**Endpoints 自 v1.33 已弃用**,真实数据源是 EndpointSlice;§五的 metrics 日志是 metrics-server 而非 apiserver 在请求 kubelet)。含静态 Pod 目录禁放备份的官方警告 + 控制器工作计数量化「假活」的排查法。 |
 | [linux-permission-debug](ops-cybersec-dba/linux-permission-debug.md) | `chmod 777` 成功但服务仍 Permission denied 的 6 层访问链调试。 |
@@ -190,17 +191,17 @@ iswiki/
 | 分类 | 文档数 |
 |---|---|
 | 🤖 ai-vibecoding-agents | 43 |
-| 🛠️ ops-cybersec-dba | 38 |
+| 🛠️ ops-cybersec-dba | 39 |
 | 🌐 web-frontend-ui | 21 |
 | ⚡ developer-productivity | 8 |
 | 📌 misc/OS-gaming-console | 2 |
 | 📚 misc/open-source-games | 1 |
 | 🌾 misc/agricultural-cv-datasets | 1 |
-| **分类小计** | **114** |
+| **分类小计** | **115** |
 | 根级（未分类） | 1 |
-| **总计** | **115** |
+| **总计** | **116** |
 
-(114 个被分类的 doc + 1 个根级 doc + 1 个根 README.md + 1 个 CONTRIBUTING.md)
+(115 个被分类的 doc + 1 个根级 doc + 1 个根 README.md + 1 个 CONTRIBUTING.md)
 
 ---
 

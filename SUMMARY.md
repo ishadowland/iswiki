@@ -109,6 +109,8 @@ iswiki — 技术调研笔记索引
 
 - [dockerDiskSpaceSOP](ops-cybersec-dba/dockerDiskSpaceSOP.md)
 
+- [DockerRemoteApiUnauthorizedTakeover](ops-cybersec-dba/DockerRemoteApiUnauthorizedTakeover.md)
+
 - [kylinV10DisableIPv6](ops-cybersec-dba/kylinV10DisableIPv6.md)
 
 - [K8sHostsEndpointsFailure](ops-cybersec-dba/K8sHostsEndpointsFailure.md)
