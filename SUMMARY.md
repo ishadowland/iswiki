@@ -10,6 +10,8 @@ iswiki — 技术调研笔记索引
 
 - [📋 ai-vibecoding-agents 域索引](ai-vibecoding-agents/README.md)
 
+- [explainer-video](ai-vibecoding-agents/explainer-video.md)
+
 - [fireside-sprint1](ai-vibecoding-agents/fireside-sprint1.md)
 
 - [GregIsenbergAiAgent](ai-vibecoding-agents/GregIsenbergAiAgent.md)

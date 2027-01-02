@@ -12,7 +12,7 @@
 ```
 iswiki/
 ├── README.md
-├── ai-vibecoding-agents/         🤖 AI coding agent / 编排 / skill(43)
+├── ai-vibecoding-agents/         🤖 AI coding agent / 编排 / skill(44)
 ├── developer-productivity/       ⚡ 开发者生产力 / 个人项目(8)
 ├── ops-cybersec-dba/             🛠️ Ops / Cybersec / DBA / 监控(39)
 ├── web-frontend-ui/              🌐 Web 前端 / UI 库 / 3D / WebGPU(23)
@@ -23,10 +23,11 @@ iswiki/
 
 ---
 
-## 🤖 [ai-vibecoding-agents/](ai-vibecoding-agents/) — AI coding agent / 编排 / skill(43)
+## 🤖 [ai-vibecoding-agents/](ai-vibecoding-agents/) — AI coding agent / 编排 / skill(44)
 
 | 文档 | 一句话 |
 |---|---|
+| [explainer-video](ai-vibecoding-agents/explainer-video.md) | 133 个 YouTube 爆款 3D 动画风格模板（Vox/Kurzgesagt/3Blue1Brown 等），纯 Three.js + Canvas 代码，$0 AI 视频成本，Claude Code/Codex/Cursor skill。 |
 | [fireside-sprint1](ai-vibecoding-agents/fireside-sprint1.md) | Fireside 异步圆桌会议平台的 Sprint 1 闭环笔记(REST 建房 → WebSocket 广播 → EndRoom)。 |
 | [i-have-adhd](ai-vibecoding-agents/i-have-adhd.md) | 让 AI coding agent 用 action-first / numbered / no-preamble 风格输出,适合 ADHD 读者。 |
 | [img2threejs](ai-vibecoding-agents/img2threejs.md) | AI 看图后按 8 阶段写 Three.js 代码,产物是可继续编辑的 TS,不是网格。 |
