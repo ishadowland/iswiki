@@ -189,6 +189,8 @@ iswiki — 技术调研笔记索引
 
 - [nova3d](web-frontend-ui/nova3d.md)
 
+- [ZzFX](web-frontend-ui/ZzFX.md)
+
 - [odometer](web-frontend-ui/odometer.md)
 
 - [pascalEditor](web-frontend-ui/pascalEditor.md)

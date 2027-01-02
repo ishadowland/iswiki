@@ -2,7 +2,7 @@
 
 > 学习笔记库 · 长期积累的项目 / 工具 / 运维 / 安全 / 3D / AI 调研
 > 按主题分类,每个目录有自己的 README.md 索引
-> **共 116 个文档,4 个顶层分类 + 3 个 misc 专题目录**
+> **共 117 个文档,4 个顶层分类 + 3 个 misc 专题目录**
 > 🌐 在线阅读(mdBook): https://ishadowland.github.io/iswiki/
 
 ---
@@ -15,7 +15,7 @@ iswiki/
 ├── ai-vibecoding-agents/         🤖 AI coding agent / 编排 / skill(43)
 ├── developer-productivity/       ⚡ 开发者生产力 / 个人项目(8)
 ├── ops-cybersec-dba/             🛠️ Ops / Cybersec / DBA / 监控(39)
-├── web-frontend-ui/              🌐 Web 前端 / UI 库 / 3D / WebGPU(21)
+├── web-frontend-ui/              🌐 Web 前端 / UI 库 / 3D / WebGPU(22)
 └── misc/
     ├── OS-gaming-console/        🎮 掌机 / 自定义 firmware(2)
     └── open-source-games/        📚 开源游戏清单 / 生态索引(1)
@@ -120,7 +120,7 @@ iswiki/
 
 ---
 
-## 🌐 [web-frontend-ui/](web-frontend-ui/) — Web 前端 / UI 库 / 3D / WebGPU(21)
+## 🌐 [web-frontend-ui/](web-frontend-ui/) — Web 前端 / UI 库 / 3D / WebGPU(22)
 
 | 文档 | 一句话 |
 |---|---|
@@ -132,6 +132,7 @@ iswiki/
 | [kage](web-frontend-ui/kage.md) | Meng To 的 244 KB 单 HTML 文件 Three.js 京都夜行寺(scroll-driven 镜头推进)。 |
 | [mapcn](web-frontend-ui/mapcn.md) | shadcn 风格的 React 地图组件库(MapLibre GL + Tailwind v4),一行注入。 |
 | [mediaPipeTasksVision](web-frontend-ui/mediaPipeTasksVision.md) | Google MediaPipe 端侧视觉任务 SDK,15 个开箱即用 Web API,WASM + GPU。 |
+| [ZzFX](web-frontend-ui/ZzFX.md) | 极轻量 JS 音效生成器（< 1KB）：20 参数实时合成复古音效，纯代码无音频文件，MIT 许可，Game Jam 首选。 |
 | [nova3d](web-frontend-ui/nova3d.md) | AI 不直接生成网格而写 Blender Python 构造程序,输出结构化 GLB。 |
 | [odometer](web-frontend-ui/odometer.md) | HubSpot 的 JS/CSS 数字动画库,< 3kb,翻牌式数字滚动过渡。 |
 | [pascalEditor](web-frontend-ui/pascalEditor.md) | R3F + WebGPU 的开源 3D 建筑/BIM/数字孪生编辑器,自带 MCP server。 |
@@ -192,16 +193,16 @@ iswiki/
 |---|---|
 | 🤖 ai-vibecoding-agents | 43 |
 | 🛠️ ops-cybersec-dba | 39 |
-| 🌐 web-frontend-ui | 21 |
+| 🌐 web-frontend-ui | 22 |
 | ⚡ developer-productivity | 8 |
 | 📌 misc/OS-gaming-console | 2 |
 | 📚 misc/open-source-games | 1 |
 | 🌾 misc/agricultural-cv-datasets | 1 |
-| **分类小计** | **115** |
+| **分类小计** | **116** |
 | 根级（未分类） | 1 |
-| **总计** | **116** |
+| **总计** | **117** |
 
-(115 个被分类的 doc + 1 个根级 doc + 1 个根 README.md + 1 个 CONTRIBUTING.md)
+(116 个被分类的 doc + 1 个根级 doc + 1 个根 README.md + 1 个 CONTRIBUTING.md)
 
 ---
 
