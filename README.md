@@ -2,7 +2,7 @@
 
 > 学习笔记库 · 长期积累的项目 / 工具 / 运维 / 安全 / 3D / AI 调研
 > 按主题分类,每个目录有自己的 README.md 索引
-> **共 117 个文档,4 个顶层分类 + 3 个 misc 专题目录**
+> **共 118 个文档,4 个顶层分类 + 3 个 misc 专题目录**
 > 🌐 在线阅读(mdBook): https://ishadowland.github.io/iswiki/
 
 ---
@@ -15,7 +15,7 @@ iswiki/
 ├── ai-vibecoding-agents/         🤖 AI coding agent / 编排 / skill(43)
 ├── developer-productivity/       ⚡ 开发者生产力 / 个人项目(8)
 ├── ops-cybersec-dba/             🛠️ Ops / Cybersec / DBA / 监控(39)
-├── web-frontend-ui/              🌐 Web 前端 / UI 库 / 3D / WebGPU(22)
+├── web-frontend-ui/              🌐 Web 前端 / UI 库 / 3D / WebGPU(23)
 └── misc/
     ├── OS-gaming-console/        🎮 掌机 / 自定义 firmware(2)
     └── open-source-games/        📚 开源游戏清单 / 生态索引(1)
@@ -120,7 +120,7 @@ iswiki/
 
 ---
 
-## 🌐 [web-frontend-ui/](web-frontend-ui/) — Web 前端 / UI 库 / 3D / WebGPU(22)
+## 🌐 [web-frontend-ui/](web-frontend-ui/) — Web 前端 / UI 库 / 3D / WebGPU(23)
 
 | 文档 | 一句话 |
 |---|---|
@@ -129,6 +129,7 @@ iswiki/
 | [animeJs](web-frontend-ui/animeJs.md) | juliangarnier/anime 的 v4 动画引擎(73.4k★ MIT),一套 `animate()` API 同时驱动 CSS / SVG / DOM / JS 对象 / Three.js 物体;零运行时依赖,ESM tree-shake 子路径(animation / timeline / stagger / svg / waapi / adapters/three);和 GSAP 对照下适合 sanfine.art 首页 hero / 卡片 stagger / SVG 描边动效。 |
 | [artemis-art-direction](web-frontend-ui/artemis-art-direction.md) | Artemis 的视觉风格 = Blueprint × 太空电影 × 琥珀橙焦点色的工程解读。 |
 | [artemis-redradman](web-frontend-ui/artemis-redradman.md) | Three.js 在浏览器里复刻 NASA Artemis II 载人登月任务(14 阶段 / 16 飞行器组件)。 |
+| [Kenney](web-frontend-ui/Kenney.md) | 老牌游戏素材站（CC0）：数千个 2D/3D 模型、UI 组件、图标，画风统一，Asset Forge 无代码 3D 生成器。网页小游戏首选。 |
 | [kage](web-frontend-ui/kage.md) | Meng To 的 244 KB 单 HTML 文件 Three.js 京都夜行寺(scroll-driven 镜头推进)。 |
 | [mapcn](web-frontend-ui/mapcn.md) | shadcn 风格的 React 地图组件库(MapLibre GL + Tailwind v4),一行注入。 |
 | [mediaPipeTasksVision](web-frontend-ui/mediaPipeTasksVision.md) | Google MediaPipe 端侧视觉任务 SDK,15 个开箱即用 Web API,WASM + GPU。 |
@@ -193,16 +194,16 @@ iswiki/
 |---|---|
 | 🤖 ai-vibecoding-agents | 43 |
 | 🛠️ ops-cybersec-dba | 39 |
-| 🌐 web-frontend-ui | 22 |
+| 🌐 web-frontend-ui | 23 |
 | ⚡ developer-productivity | 8 |
 | 📌 misc/OS-gaming-console | 2 |
 | 📚 misc/open-source-games | 1 |
 | 🌾 misc/agricultural-cv-datasets | 1 |
-| **分类小计** | **116** |
+| **分类小计** | **117** |
 | 根级（未分类） | 1 |
-| **总计** | **117** |
+| **总计** | **118** |
 
-(116 个被分类的 doc + 1 个根级 doc + 1 个根 README.md + 1 个 CONTRIBUTING.md)
+(117 个被分类的 doc + 1 个根级 doc + 1 个根 README.md + 1 个 CONTRIBUTING.md)
 
 ---
 

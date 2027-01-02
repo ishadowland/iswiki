@@ -15,6 +15,7 @@
 | [artemis-redradman](artemis-redradman.md)
 | [humanAtlas](humanAtlas.md)
 | [kage](kage.md)
+| [Kenney](Kenney.md) | 老牌游戏素材站（CC0 全站公有领域，免费商用无需署名）：数千个 2D/3D 模型、UI 组件、图标，画风统一，Asset Forge 无代码 3D 生成器。网页小游戏首选。 |
 | [mapcn](mapcn.md)
 | [mediaPipeTasksVision](mediaPipeTasksVision.md)
 | [nova3d](nova3d.md)

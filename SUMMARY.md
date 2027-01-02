@@ -183,6 +183,8 @@ iswiki — 技术调研笔记索引
 
 - [kage](web-frontend-ui/kage.md)
 
+- [Kenney](web-frontend-ui/Kenney.md)
+
 - [mapcn](web-frontend-ui/mapcn.md)
 
 - [mediaPipeTasksVision](web-frontend-ui/mediaPipeTasksVision.md)
